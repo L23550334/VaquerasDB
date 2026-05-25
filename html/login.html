@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Las Vaqueras</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="/js/login.js"></script>
+</head>
+
+<body class="login-page">
+
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="login-header">
+                <img src="../images/vaqueras.jpeg" alt="Logo Las Vaqueras" class="login-logo">
+                <h1 class="login-title">Sistema Las Vaqueras.</h1>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label>Usuario:</label>
+                    <input type="text" id="username" class="custom-input" placeholder="admin" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Contraseña:</label>
+                    <input type="password" id="password" class="custom-input" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    <i class="bi bi-box-arrow-in-right"></i> Iniciar Sesión
+                </button>
+            </form>
+
+            <div class="login-footer">
+                <p>© 2026 Las vaqueras.</p>
+            </div>
+        </div>
+    </div>
+    <div id="errorModal" class="custom-modal">
+        <div class="modal-content-error">
+            <i class="bi bi-exclamation-circle-fill"></i>
+            <h3>¡Oops!</h3>
+            <p id="errorMessage">Usuario o contraseña incorrectos.</p>
+            <button onclick="cerrarModal()" class="btn-modal">Aceptar</button>
+        </div>
+    </div>
+</body>
+
+</html>
